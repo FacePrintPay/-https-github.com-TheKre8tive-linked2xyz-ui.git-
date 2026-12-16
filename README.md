@@ -1,2 +1,13 @@
 # -https-github.com-TheKre8tive-linked2xyz-ui.git-
 
+**Sovereign AIOS Node** • `FacePrintPay/-https-github.com-TheKre8tive-linked2xyz-ui.git-` • License: `Apache-2.0`
+
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_3_PORTALS_CANVAS` — End-user web portal, interactive canvas & sponsorship UI.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=-https-github.com-TheKre8tive-linked2xyz-ui.git-&repo=FacePrintPay/-https-github.com-TheKre8tive-linked2xyz-ui.git-)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=-https-github.com-TheKre8tive-linked2xyz-ui.git-&repo=FacePrintPay/-https-github.com-TheKre8tive-linked2xyz-ui.git-)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/-https-github.com-TheKre8tive-linked2xyz-ui.git-_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (14 Files)
+`{"HTML": 3, "SQL": 1, "Shell": 1}`
